@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aetheris — Next-Gen AI Spatial Workspace</title>
+  <meta name="description" content="Design, automate, and scale your product workflow with Aetheris. The spatial computing AI environment built for high-performance engineering teams.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Lucide Icons (CDN version for simple utility icons) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lucide-static@0.321.0/font/lucide.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#logo-grad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <defs>
+            <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#7c3aed" />
+              <stop offset="100%" stop-color="#06b6d4" />
+            </linearGradient>
+          </defs>
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+        </svg>
+        Aetheris<span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-links" id="nav-links">
+        <a href="#features">Features</a>
+        <a href="#demo">Interactive Sandbox</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#pricing" class="btn btn-secondary">Sign In</a>
+        <a href="#pricing" class="btn btn-primary" style="margin-left: 1rem; padding: 0.6rem 1.2rem;">Launch App</a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Aetheris v2.0 is now live
+      </div>
+      <h1>The Spatial AI OS for <span class="text-gradient">Fast Teams</span></h1>
+      <p>Aetheris fuses natural language reasoning with spatial UI nodes to let you monitor, orchestrate, and deploy software workflows visually. Zero configs, infinite scale.</p>
+      
+      <div class="hero-ctas">
+        <a href="#demo" class="btn btn-primary">
+          Try AI Sandbox
+          <i class="lucide-arrow-right"></i>
+        </a>
+        <a href="#features" class="btn btn-secondary">Explore Features</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <h3>250k+</h3>
+          <p>Deployments</p>
+        </div>
+        <div class="stat-item">
+          <h3>99.99%</h3>
+          <p>Uptime SLA</p>
+        </div>
+        <div class="stat-item">
+          <h3>10x</h3>
+          <p>Velocity gain</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <!-- Simulated Interactive Dashboard -->
+      <div class="mock-dashboard">
+        <div class="dashboard-header">
+          <div class="window-dots">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="dashboard-title">workspace // aetheris-prod-core</div>
+          <div style="width: 42px;"></div> <!-- spacer -->
+        </div>
+        
+        <div class="dashboard-body">
+          <div class="dash-sidebar">
+            <div class="sidebar-item active"></div>
+            <div class="sidebar-item"></div>
+            <div class="sidebar-item"></div>
+            <div class="sidebar-item"></div>
+          </div>
+          
+          <div class="dash-main">
+            <div class="dash-row-top">
+              <div class="dash-card">
+                <h4>System Throughput</h4>
+                <div class="value text-gradient-cyan">94.2k/s</div>
+                <div class="sparkline"></div>
+              </div>
+              <div class="dash-card">
+                <h4>Active Agents</h4>
+                <div class="value">14 active</div>
+                <div style="font-size: 0.7rem; color: #10b981; margin-top: 0.5rem;">
+                  <i class="lucide-trending-up" style="font-size: 0.8rem;"></i> +18% from yesterday
+                </div>
+              </div>
+            </div>
+            
+            <div class="dash-card-large">
+              <h4 style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.5rem;">Orchestration Performance</h4>
+              <div class="chart-placeholder">
+                <div class="chart-bar" style="height: 45%;"></div>
+                <div class="chart-bar" style="height: 65%;"></div>
+                <div class="chart-bar" style="height: 50%;"></div>
+                <div class="chart-bar" style="height: 85%;"></div>
+                <div class="chart-bar" style="height: 70%;"></div>
+                <div class="chart-bar" style="height: 95%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sandbox / Live Demo Section -->
+  <section class="sandbox-section" id="demo">
+    <h2 class="text-gradient">Experience Aetheris Live</h2>
+    <p class="subtitle">Interact with our AI execution model in real-time. Prompt the environment to generate structure instantly.</p>
+    
+    <div class="sandbox-container">
+      <div class="sandbox-interface">
+        <h3>AI Workspace Sandbox</h3>
+        <p>Type a workflow directive, or click one of the quick presets below to watch Aetheris orchestrate your command dynamically in the virtual terminal.</p>
+        
+        <div class="sandbox-controls">
+          <div class="sandbox-input-wrapper">
+            <input type="text" id="sandbox-input" placeholder="Ask Aetheris to build or run a workflow..." value="Configure automated deployment pipeline">
+            <button id="sandbox-btn">Run Command</button>
+          </div>
+          
+          <div class="sandbox-presets">
+            <button class="preset-btn" data-cmd="Analyze sales forecast & render chart">Forecast Sales</button>
+            <button class="preset-btn" data-cmd="Deploy modern staging environment to GCP">Staging Deploy</button>
+            <button class="preset-btn" data-cmd="Scan codebase for security vulnerabilities">Security Scan</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="sandbox-screen">
+        <div class="terminal-header">
+          <span>AETHERIS RUNTIME v2.0.4</span>
+          <span>ONLINE</span>
+        </div>
+        <div class="terminal-logs" id="terminal-logs">
+          <div class="log-entry">
+            <span class="log-prompt">aetheris &gt;</span>
+            <span class="log-text">Welcome to the sandbox. Select a command or write your own.</span>
+          </div>
+          <div class="log-entry" id="cursor-entry">
+            <span class="log-prompt">aetheris &gt;</span>
+            <span class="log-cursor"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <h2>Features Tailored for <span class="text-gradient-cyan">Modern Scale</span></h2>
+    <p class="subtitle">Engineered to eliminate context switching, configuration debt, and deployment bottlenecks.</p>
+    
+    <div class="features-grid">
+      <!-- Feature 1 -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="lucide-layout-grid"></i>
+        </div>
+        <h3>Spatial Canvas UI</h3>
+        <p>Build and connect infrastructure, databases, and LLM nodes on an infinite zoomable canvas interface designed for collaboration.</p>
+      </div>
+      
+      <!-- Feature 2 -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="lucide-zap"></i>
+        </div>
+        <h3>Instant Sandbox</h3>
+        <p>Spin up complete development container environments automatically from natural language prompts, compiled in milliseconds.</p>
+      </div>
+      
+      <!-- Feature 3 -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="lucide-cpu"></i>
+        </div>
+        <h3>Agentic Automation</h3>
+        <p>Write jobs, schedule task triggers, and deploy self-healing background agents to monitor endpoints and repair pipelines.</p>
+      </div>
+      
+      <!-- Feature 4 -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="lucide-shield-check"></i>
+        </div>
+        <h3>Enterprise Shield</h3>
+        <p>Bank-grade isolation and zero-trust sandboxes. Secure authentication layer out of the box for database structures and secret stores.</p>
+      </div>
+      
+      <!-- Feature 5 -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="lucide-bar-chart-3"></i>
+        </div>
+        <h3>Deep Observability</h3>
+        <p>Real-time analytics, visual trace profiling, and structured logs. Know exactly how many tokens and server requests were processed.</p>
+      </div>
+      
+      <!-- Feature 6 -->
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="lucide-git-branch"></i>
+        </div>
+        <h3>VCS Native</h3>
+        <p>Auto-commits canvas layout configurations into standard YAML schema files. Syncs with GitHub, GitLab, and local repositories instantly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing-section" id="pricing">
+    <h2>Flexible Plans for <span class="text-gradient">Every Scale</span></h2>
+    <p class="subtitle">Start building for free. Upgrade as you scale or add team members.</p>
+    
+    <div class="toggle-container">
+      <span class="toggle-label active" id="monthly-label">Monthly</span>
+      <div class="toggle-switch" id="billing-switch">
+        <span></span>
+      </div>
+      <span class="toggle-label" id="yearly-label">Yearly <span style="color: var(--accent); font-weight: 700;">(Save 20%)</span></span>
+    </div>
+    
+    <div class="pricing-grid">
+      <!-- Plan 1 -->
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <h3>Starter</h3>
+          <p>For independent developers and prototypes.</p>
+        </div>
+        <div class="price" id="price-starter">
+          $0<span>/mo</span>
+        </div>
+        <ul class="pricing-features">
+          <li class="included"><i class="lucide-check"></i> 1 Spatial Sandbox</li>
+          <li class="included"><i class="lucide-check"></i> 100 Runs / Month</li>
+          <li class="included"><i class="lucide-check"></i> Basic AI Agent Autopilot</li>
+          <li class="not-included"><i class="lucide-x"></i> Team Workspace</li>
+          <li class="not-included"><i class="lucide-x"></i> Dedicated API Access</li>
+        </ul>
+        <button class="btn btn-secondary">Get Started</button>
+      </div>
+      
+      <!-- Plan 2 -->
+      <div class="pricing-card popular">
+        <div class="pricing-header">
+          <h3>Pro</h3>
+          <p>For professional teams and growing applications.</p>
+        </div>
+        <div class="price" id="price-pro">
+          $29<span>/mo</span>
+        </div>
+        <ul class="pricing-features">
+          <li class="included"><i class="lucide-check"></i> Infinite Spatial Sandboxes</li>
+          <li class="included"><i class="lucide-check"></i> 10,000 Runs / Month</li>
+          <li class="included"><i class="lucide-check"></i> Advanced Agentic Execution</li>
+          <li class="included"><i class="lucide-check"></i> Collaborative Workspace</li>
+          <li class="not-included"><i class="lucide-x"></i> Custom SLA & Support</li>
+        </ul>
+        <button class="btn btn-primary">Start 14-Day Free Trial</button>
+      </div>
+      
+      <!-- Plan 3 -->
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <h3>Enterprise</h3>
+          <p>For large organizations with custom requirements.</p>
+        </div>
+        <div class="price" id="price-enterprise">
+          Custom
+        </div>
+        <ul class="pricing-features">
+          <li class="included"><i class="lucide-check"></i> Infinite Sandboxes & Runs</li>
+          <li class="included"><i class="lucide-check"></i> Custom Fine-Tuned Local Agents</li>
+          <li class="included"><i class="lucide-check"></i> SSO & Advanced Auditing</li>
+          <li class="included"><i class="lucide-check"></i> Dedicated SLA & 24/7 Support</li>
+          <li class="included"><i class="lucide-check"></i> VPC & On-Premises Deployments</li>
+        </ul>
+        <button class="btn btn-secondary">Contact Sales</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faq">
+    <h2>Frequently Asked <span class="text-gradient-cyan">Questions</span></h2>
+    <p class="subtitle">Everything you need to know about Aetheris and how it fits into your workflow.</p>
+    
+    <div class="faq-container">
+      <div class="faq-item">
+        <div class="faq-question">
+          How does the AI Sandbox run code?
+          <i class="lucide-plus faq-icon"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Aetheris spins up lightweight, secure isolated sandboxes (WebAssembly and Docker micro-containers) that execute your workflows securely. These containers run temporarily and automatically shut down to prevent resource leakage, keeping operational costs at absolute zero.</p>
+        </div>
+      </div>
+      
+      <div class="faq-item">
+        <div class="faq-question">
+          Can I integrate Aetheris with my existing GitHub repositories?
+          <i class="lucide-plus faq-icon"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Yes, absolutely. Aetheris links directly to your GitHub account. Every configuration you make on our visual canvas interface translates into Git-native configuration files (.yaml) that are pushed directly to your branches. You maintain complete control over your codebase.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Is my proprietary data used to train the AI model?
+          <i class="lucide-plus faq-icon"></i>
+        </div>
+        <div class="faq-answer">
+          <p>No. We operate under a strict privacy policy. Your repository code, database credentials, and execution logs are completely encrypted. They are never logged or stored for model training purposes. Enterprise customers can run self-hosted local LLM integrations for total data sovereignty.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          What happens when I hit my monthly run limit?
+          <i class="lucide-plus faq-icon"></i>
+        </div>
+        <div class="faq-answer">
+          <p>If you reach the limit on Starter or Pro tiers, your sandboxes remain active but background automations will pause. You will receive email notifications when you reach 80% and 100% capacity, giving you options to upgrade or pay-as-you-go for extra execution runs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#" class="logo" style="margin-bottom: 1rem;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#logo-grad-footer)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <defs>
+              <linearGradient id="logo-grad-footer" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#7c3aed" />
+                <stop offset="100%" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+          </svg>
+          Aetheris<span class="logo-dot"></span>
+        </a>
+        <p>Next-generation spatial computing environment designed for scalable development, deployment, and operation of AI workflow models.</p>
+        
+        <div class="social-links">
+          <a href="#" aria-label="Twitter"><i class="lucide-twitter"></i></a>
+          <a href="#" aria-label="Github"><i class="lucide-github"></i></a>
+          <a href="#" aria-label="Linkedin"><i class="lucide-linkedin"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#demo">AI Sandbox</a></li>
+          <li><a href="#pricing">Pricing Plans</a></li>
+          <li><a href="#">Roadmap</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Security</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Newsletter</h4>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Get notified about fresh feature updates and architectural notes.</p>
+        <form class="newsletter-form" id="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="Enter your email" required id="newsletter-email">
+          <button type="submit" aria-label="Subscribe">
+            <i class="lucide-send"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Aetheris Inc. All rights reserved.</p>
+      <div style="display: flex; gap: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">SLA Agreement</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
